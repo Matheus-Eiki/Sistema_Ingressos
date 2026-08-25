@@ -19,7 +19,6 @@ namespace Sistema_Ingressos
             return Taxa + Ingresso;
             
         }
-
         public double CalcularDesconto()
         {
             double Desconto = 0.1;
@@ -31,7 +30,7 @@ namespace Sistema_Ingressos
             {
                 return CalcularCustoBruto();
             }
-            
+
         }
         public bool ElegivelNoturno()
         {
